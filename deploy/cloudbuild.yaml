@@ -7,8 +7,8 @@
 substitutions:
   _PROJECT_ID: "project-057f39ba-0828-4427-9b7"
   _REGION: "us-central1"
-  _SERVICE_NAME: "bestbuy-agentic-search"
-  _REPO: "bestbuy-search"
+  _SERVICE_NAME: "agentic-product-search"
+  _REPO: "agentic-search"
   _DATA_BUCKET: "bestbuy-search-data-project-057f39ba"
 
 steps:

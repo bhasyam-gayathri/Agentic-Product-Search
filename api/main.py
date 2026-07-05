@@ -1,5 +1,5 @@
 """
-FastAPI service exposing the BestBuy agentic search pipeline.
+FastAPI service exposing the Agentic Product Search pipeline.
 
 Endpoints:
     POST /search  — run full pipeline, return ranked products + latency breakdown
@@ -31,7 +31,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="BestBuy Agentic Search",
+    title="Agentic Product Search",
     description="LLM intent parsing + dense retrieval + cross-encoder reranking",
     version="1.0.0",
     lifespan=lifespan,
@@ -85,7 +85,7 @@ def health():
 @app.get("/")
 def root():
     return {
-        "service": "BestBuy Agentic Search",
+        "service": "Agentic Product Search",
         "docs": "/docs",
         "search": "POST /search",
     }
