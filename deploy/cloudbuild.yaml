@@ -1,0 +1,65 @@
+# Cloud Build configuration: builds Docker image and deploys to Cloud Run.
+#
+# Usage:
+#   gcloud builds submit --config deploy/cloudbuild.yaml \
+#     --substitutions="_PROJECT_ID=<your-gcp-project>,_REGION=us-central1"
+
+substitutions:
+  _PROJECT_ID: "project-057f39ba-0828-4427-9b7"
+  _REGION: "us-central1"
+  _SERVICE_NAME: "bestbuy-agentic-search"
+  _REPO: "bestbuy-search"
+  _DATA_BUCKET: "bestbuy-search-data-project-057f39ba"
+
+steps:
+  # Step 0: Download data files from GCS into the build workspace
+  - name: "gcr.io/cloud-builders/gsutil"
+    args:
+      - "-m"
+      - "cp"
+      - "gs://${_DATA_BUCKET}/faiss.index"
+      - "gs://${_DATA_BUCKET}/id_map.json"
+      - "data/"
+    id: "fetch-data"
+
+  # Step 1: Build the Docker image (data files now present in workspace)
+  - name: "gcr.io/cloud-builders/docker"
+    args:
+      - "build"
+      - "-t"
+      - "${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPO}/${_SERVICE_NAME}:latest"
+      - "."
+    waitFor: ["fetch-data"]
+    id: "build"
+
+  # Step 2: Push image to Artifact Registry
+  - name: "gcr.io/cloud-builders/docker"
+    args: ["push", "${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPO}/${_SERVICE_NAME}:latest"]
+    waitFor: ["build"]
+    id: "push"
+
+  # Step 3: Deploy to Cloud Run
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    entrypoint: gcloud
+    args:
+      - "run"
+      - "deploy"
+      - "${_SERVICE_NAME}"
+      - "--image=${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPO}/${_SERVICE_NAME}:latest"
+      - "--region=${_REGION}"
+      - "--platform=managed"
+      - "--allow-unauthenticated"
+      - "--memory=4Gi"
+      - "--cpu=2"
+      - "--timeout=300"
+      - "--concurrency=10"
+      - "--cpu-boost"
+      - "--set-env-vars=INDEX_PATH=/app/data/faiss.index,ID_MAP_PATH=/app/data/id_map.json"
+      - "--set-secrets=ANTHROPIC_API_KEY=anthropic-api-key:latest"
+    waitFor: ["push"]
+
+images:
+  - "${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPO}/${_SERVICE_NAME}:latest"
+
+options:
+  logging: CLOUD_LOGGING_ONLY

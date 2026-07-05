@@ -1,0 +1,15 @@
+.env
+data/products.jsonl
+data/faiss.index
+data/id_map.json
+eval/labels.json
+eval/results.json
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+*.xlsx
+~$*

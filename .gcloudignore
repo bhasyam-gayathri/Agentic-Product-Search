@@ -1,0 +1,22 @@
+# Files to exclude from gcloud builds submit tarball.
+# Data files (products.jsonl, faiss.index, id_map.json) are intentionally
+# NOT excluded here — they must be baked into the Docker image.
+
+.env
+.gcloudignore
+.git/
+.gitignore
+data/faiss.index
+data/id_map.json
+data/products.jsonl
+
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+eval/labels.json
+eval/results.json

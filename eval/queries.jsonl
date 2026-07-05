@@ -1,0 +1,50 @@
+{"id": "q01", "query": "best 65-inch TV under $800 for a bright room", "category": "televisions", "budget_max": 800}
+{"id": "q02", "query": "4K OLED TV Samsung under $1500", "category": "televisions", "budget_max": 1500}
+{"id": "q03", "query": "small TV for bedroom around $300", "category": "televisions", "budget_max": 300}
+{"id": "q04", "query": "gaming TV with 120Hz refresh rate under $1000", "category": "televisions", "budget_max": 1000}
+{"id": "q05", "query": "LG 55 inch smart TV", "category": "televisions", "budget_max": null}
+{"id": "q06", "query": "gaming laptop under $1200 with RTX 4060 for video editing", "category": "laptops", "budget_max": 1200}
+{"id": "q07", "query": "MacBook Air for college student", "category": "laptops", "budget_max": null}
+{"id": "q08", "query": "lightweight laptop for travel under $800", "category": "laptops", "budget_max": 800}
+{"id": "q09", "query": "Dell XPS 13 or similar ultrabook", "category": "laptops", "budget_max": null}
+{"id": "q10", "query": "best laptop for programming under $1000 with 16GB RAM", "category": "laptops", "budget_max": 1000}
+{"id": "q11", "query": "iPhone 15 Pro Max", "category": "cell-phones", "budget_max": null}
+{"id": "q12", "query": "Android phone with best camera under $600", "category": "cell-phones", "budget_max": 600}
+{"id": "q13", "query": "Samsung Galaxy S24 unlocked", "category": "cell-phones", "budget_max": null}
+{"id": "q14", "query": "cheap smartphone for elderly parent under $200", "category": "cell-phones", "budget_max": 200}
+{"id": "q15", "query": "5G phone with long battery life under $500", "category": "cell-phones", "budget_max": 500}
+{"id": "q16", "query": "noise canceling headphones for commute under $300", "category": "audio", "budget_max": 300}
+{"id": "q17", "query": "Sony WH-1000XM5 or Bose QC45", "category": "audio", "budget_max": null}
+{"id": "q18", "query": "wireless earbuds under $100 for running", "category": "audio", "budget_max": 100}
+{"id": "q19", "query": "Bluetooth speaker for outdoor parties", "category": "audio", "budget_max": null}
+{"id": "q20", "query": "soundbar for LG TV under $400", "category": "audio", "budget_max": 400}
+{"id": "q21", "query": "French door refrigerator under $1500 stainless steel", "category": "appliances", "budget_max": 1500}
+{"id": "q22", "query": "washer dryer combo for small apartment", "category": "appliances", "budget_max": null}
+{"id": "q23", "query": "dishwasher with quiet operation under $700", "category": "appliances", "budget_max": 700}
+{"id": "q24", "query": "air fryer oven combo under $150", "category": "appliances", "budget_max": 150}
+{"id": "q25", "query": "KitchenAid stand mixer", "category": "appliances", "budget_max": null}
+{"id": "q26", "query": "75 inch TV under $600 for Super Bowl party", "category": "televisions", "budget_max": 600}
+{"id": "q27", "query": "TV with built-in Roku under $500", "category": "televisions", "budget_max": 500}
+{"id": "q28", "query": "laptop with 17 inch screen for home office", "category": "laptops", "budget_max": null}
+{"id": "q29", "query": "business laptop with long battery life Lenovo ThinkPad", "category": "laptops", "budget_max": null}
+{"id": "q30", "query": "phone with best zoom camera Samsung", "category": "cell-phones", "budget_max": null}
+{"id": "q31", "query": "over ear headphones for music production under $200", "category": "audio", "budget_max": 200}
+{"id": "q32", "query": "portable bluetooth speaker waterproof JBL", "category": "audio", "budget_max": null}
+{"id": "q33", "query": "chest freezer for garage under $400", "category": "appliances", "budget_max": 400}
+{"id": "q34", "query": "robot vacuum for pet hair under $300", "category": "appliances", "budget_max": 300}
+{"id": "q35", "query": "gaming headset with microphone for Xbox", "category": "audio", "budget_max": null}
+{"id": "q36", "query": "budget 4K TV 50 inch under $350", "category": "televisions", "budget_max": 350}
+{"id": "q37", "query": "Chromebook for kids schoolwork under $300", "category": "laptops", "budget_max": 300}
+{"id": "q38", "query": "refurbished iPhone under $500", "category": "cell-phones", "budget_max": 500}
+{"id": "q39", "query": "coffee maker with grinder under $200", "category": "appliances", "budget_max": 200}
+{"id": "q40", "query": "monitor for gaming 144Hz 27 inch", "category": "laptops", "budget_max": null}
+{"id": "q41", "query": "QLED TV vs OLED which is better under $900", "category": "televisions", "budget_max": 900}
+{"id": "q42", "query": "laptop for architecture students with GPU", "category": "laptops", "budget_max": null}
+{"id": "q43", "query": "flip phone for senior citizen simple to use", "category": "cell-phones", "budget_max": null}
+{"id": "q44", "query": "studio monitor speakers for home recording", "category": "audio", "budget_max": null}
+{"id": "q45", "query": "countertop microwave under $100", "category": "appliances", "budget_max": 100}
+{"id": "q46", "query": "Google Pixel 8 or Pixel 9", "category": "cell-phones", "budget_max": null}
+{"id": "q47", "query": "portable air conditioner for bedroom under $500", "category": "appliances", "budget_max": 500}
+{"id": "q48", "query": "8K TV LG or Samsung", "category": "televisions", "budget_max": null}
+{"id": "q49", "query": "gaming PC laptop Asus ROG under $1500", "category": "laptops", "budget_max": 1500}
+{"id": "q50", "query": "true wireless earbuds with noise cancellation Apple AirPods", "category": "audio", "budget_max": null}
