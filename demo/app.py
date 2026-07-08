@@ -16,14 +16,14 @@ EXAMPLES = [
 ]
 
 st.set_page_config(
-    page_title="BestBuy Agentic Search",
+    page_title="Intent based product Search",
     page_icon="🛒",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
 
 # ── Header ────────────────────────────────────────────────────────────────────
-st.markdown("## 🛒 BestBuy Agentic Search")
+st.markdown("## 🛒 Intent based product Search")
 st.markdown(
     "Natural language product search powered by **Claude Haiku** intent parsing, "
     "**FAISS** dense retrieval, and **cross-encoder** reranking — deployed on **GCP Cloud Run**."
